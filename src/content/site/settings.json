@@ -2,23 +2,17 @@
   "name": "Paradiso Pizza",
   "legalName": "Paradiso Pizza",
   "tagline": "Pizza, cannoli and tiramisu in the heart of Titirangi.",
-  "url": "https://paradisopizza.co.nz",
   "description": "Paradiso Pizza serves handmade pizza, cannoli and tiramisu in Titirangi village, with online ordering and a menu inspired by Dante.",
+  "url": "https://paradisopizza.co.nz",
   "email": "hello@paradisopizza.co.nz",
   "phone": "+64211507740",
   "phoneDisplay": "021 150 7740",
-  "address": {
-    "street": "120 Park Road",
-    "locality": "Titirangi",
-    "region": "Auckland",
-    "postalCode": "0604",
-    "country": "NZ"
-  },
+  "orderUrl": "https://venues.heybustle.com/NZ/paradiso-pizza",
+  "formAccessKey": "REPLACE_WITH_WEB3FORMS_ACCESS_KEY",
   "areas": [
     "Titirangi",
     "West Auckland"
   ],
-  "orderUrl": "https://venues.heybustle.com/NZ/paradiso-pizza",
   "hours": [
     "Monday-Saturday from 4pm until sold out",
     "Sunday from 12pm until sold out"
@@ -42,10 +36,16 @@
       "opens": "12:00"
     }
   ],
-  "formAccessKey": "REPLACE_WITH_WEB3FORMS_ACCESS_KEY",
+  "address": {
+    "street": "120 Park Road",
+    "locality": "Titirangi",
+    "region": "Auckland",
+    "postalCode": "0604",
+    "country": "NZ"
+  },
   "primaryCta": {
-    "label": "Order now",
-    "href": "https://venues.heybustle.com/NZ/paradiso-pizza"
+    "label": "Book a table",
+    "href": "https://bookings.nowbookit.com/?accountid=389dffba-2e3f-42d7-bc9c-631e412e10b2&venueid=15135&colors=hex,7d0101&bg=transparent"
   },
   "nav": [
     {
